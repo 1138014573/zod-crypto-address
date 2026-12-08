@@ -1,0 +1,24 @@
+{
+  "name": "zod-crypto-address",
+  "version": "0.1.0",
+  "description": "Zod 4 schemas for deterministic multi-chain cryptocurrency address checksum and memo/tag policy validation across 46 blockchains.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "homepage": "https://allswap.io/tools/address-validator",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/1138014573/zod-crypto-address.git"
+  },
+  "license": "MIT",
+  "keywords": ["zod", "zod4", "crypto", "blockchain", "address-validation", "allswap"],
+  "peerDependencies": {
+    "zod": "^4.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0",
+    "zod": "^4.0.0"
+  },
+  "scripts": {
+    "build": "tsc"
+  }
+}
